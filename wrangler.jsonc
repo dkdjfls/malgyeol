@@ -3,6 +3,8 @@
   "name": "malgyeol",
   "main": "worker/index.ts",
   "compatibility_date": "2026-12-01",
+  // Gemini는 홍콩 등 일부 지역의 요청을 거절하므로, 항상 지원되는 지역에서 실행한다.
+  "placement": { "region": "gcp:us-west1" },
   // 한 사람(IP)이 1분에 10번까지만 AI를 부를 수 있다.
   "ratelimits": [{ "name": "LIMITER", "namespace_id": "1001", "simple": { "limit": 10, "period": 60 } }],
   "assets": {
